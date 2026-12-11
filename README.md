@@ -30,9 +30,9 @@
 
 <!-- FEATURED-PROJECTS:END -->
 
-## 🌐 中文汉化
+## 🔋 RearCharge
 
-[CleanSweep 简体中文版](https://github.com/NiToot/CleanSweep-zh-CN) · Windows 清理工具 GUI 汉化，基于 Thomas Loupe 原作，按 GPLv3 发布。[下载运行包](https://github.com/NiToot/CleanSweep-zh-CN/releases/latest)
+[RearCharge](https://github.com/NiToot/RearCharge) · 小米 17 Pro 背屏充电仪表盘，支持 Shizuku 免 Root、实时功率、RGB 配色与温度提醒。
 
 ## 🐍 Contribution Snake
 
