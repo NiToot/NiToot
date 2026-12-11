@@ -4,7 +4,7 @@
 
 <h2 align="center">Hi there, I'm NiToot 👋</h2>
 
-<p align="center">用代码把想法变成作品 · Java / Spring Boot / Vue</p>
+<p align="center">用代码把想法变成作品 · Java / Spring Boot / Vue / Flutter / Dart / Android</p>
 
 <p align="center">
   <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=NiToot&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views" /></a>
