@@ -30,7 +30,10 @@ jobs:
           script: |
             const assert = require('node:assert/strict');
             // 手动维护展示名单；不会扫描或自动展示其他仓库。
-            const projects = [{ owner: 'NiToot', repo: 'DormitoryManagementSystem' }];
+            const projects = [
+              { owner: 'NiToot', repo: 'DormitoryManagementSystem' },
+              { owner: 'NiToot', repo: 'RearCharge' }
+            ];
             const start = '<!-- FEATURED-PROJECTS:START -->';
             const end = '<!-- FEATURED-PROJECTS:END -->';
             const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({

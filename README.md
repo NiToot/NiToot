@@ -28,11 +28,15 @@
 
 <p><a href="https://github.com/NiToot/DormitoryManagementSystem">查看项目与源码 →</a></p>
 
+<h3><a href="https://github.com/NiToot/RearCharge">RearCharge</a></h3>
+
+<p>小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。</p>
+
+<p>⭐ Stars：19 · 🍴 Forks：2 · 💻 Java · 最近推送：2026-12-11</p>
+
+<p><a href="https://github.com/NiToot/RearCharge">查看项目与源码 →</a></p>
+
 <!-- FEATURED-PROJECTS:END -->
-
-## 🔋 RearCharge
-
-[RearCharge](https://github.com/NiToot/RearCharge) · 小米 17 Pro 背屏充电仪表盘，支持 Shizuku 免 Root、实时功率、RGB 配色与温度提醒。
 
 ## 🐍 Contribution Snake
 
