@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=java,spring,vue&theme=dark&perline=3" alt="Java, Spring, Vue" /></a>
+  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=java,spring,vue,flutter,dart,android&theme=dark&perline=6" alt="Java, Spring Boot, Vue, Flutter, Dart, Android" /></a>
 </p>
 
 ## 🚀 Featured Project
